@@ -1,4 +1,5 @@
 *.pkg
 /sce_sys/*.sfo
+/sce_sys/*.json
 /baseq2/*
 !/baseq2/config.cfg

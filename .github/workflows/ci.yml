@@ -12,29 +12,36 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        console: [ps4, ps5]
     steps:
       - name: Install toolchain
         run: |
-          wget https://github.com/ps4-homebrew-dev/pacbrew/releases/latest/download/ps4-homebrew-dev.tar.gz
-          sudo tar xf ps4-homebrew-dev.tar.gz -C /
+          wget https://github.com/libre-sce-dev/pacbrew/releases/latest/download/${{ matrix.console }}-dev.tar.gz
+          sudo tar xf ${{ matrix.console }}-dev.tar.gz -C /
 
       - name: Checkout Homebrew
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Install dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y clang-20 lld-20 llvm-20 p7zip-full
+          sudo apt-get install -y clang-21 lld-21 llvm-21 pkg-config p7zip-full
 
       - name: Build Homebrew
-        run: |
-          PS4_HOMEBREW_SDK=/opt/ps4-homebrew-sdk ./build-base.sh
+        run: ./build.sh ${{ matrix.console }}
+        env:
+          LIBRE_SCE_SDK: /opt/libre-sce-sdk
 
       - name: Upload Homebrew
         uses: actions/upload-artifact@v4
         with:
-          name: Homebrew
-          path: "*.pkg"
+          name: yquake2-${{ matrix.console }}
+          path: yquake2-${{ matrix.console }}.pkg
           if-no-files-found: error
 
   release:
@@ -47,7 +54,7 @@ jobs:
       - name: Download artifacts
         uses: actions/download-artifact@v4
         with:
-          name: Homebrew
+          merge-multiple: true
           path: .
 
       - name: Create GitHub Release (pre-release)

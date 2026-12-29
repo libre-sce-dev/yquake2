@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<psproject fmt="gp5" version="1000">
+  <volume>
+    <volume_type>prospero_ac</volume_type>
+    <package content_id="IV0000-YQII50001_00-QUAKE2SOUNDTRACK"
+             passcode="00000000000000000000000000000000"
+             c_date="2026-12-05 00:00:00" />
+  </volume>
+  <files>
+    <file dst_path="sce_sys/param.json" src_path="sce_sys/soundtrack.json" />
+    <file dst_path="sce_sys/icon0.png" src_path="sce_sys/icon0.png" />
+    <file dst_path="baseq2/music/02.ogg" src_path="baseq2/music/02.ogg" />
+    <file dst_path="baseq2/music/03.ogg" src_path="baseq2/music/03.ogg" />
+    <file dst_path="baseq2/music/04.ogg" src_path="baseq2/music/04.ogg" />
+    <file dst_path="baseq2/music/05.ogg" src_path="baseq2/music/05.ogg" />
+    <file dst_path="baseq2/music/06.ogg" src_path="baseq2/music/06.ogg" />
+    <file dst_path="baseq2/music/07.ogg" src_path="baseq2/music/07.ogg" />
+    <file dst_path="baseq2/music/08.ogg" src_path="baseq2/music/08.ogg" />
+    <file dst_path="baseq2/music/09.ogg" src_path="baseq2/music/09.ogg" />
+    <file dst_path="baseq2/music/10.ogg" src_path="baseq2/music/10.ogg" />
+    <file dst_path="baseq2/music/11.ogg" src_path="baseq2/music/11.ogg" />
+  </files>
+</psproject>

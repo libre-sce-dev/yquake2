@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<psproject fmt="gp5" version="1000">
+  <volume>
+    <volume_type>prospero_ac</volume_type>
+    <package content_id="IV0000-YQII50001_00-QUAKE2FULLGAME00"
+             passcode="00000000000000000000000000000000"
+             c_date="2026-12-05 00:00:00" />
+  </volume>
+  <files>
+    <file dst_path="sce_sys/param.json" src_path="sce_sys/fullgame.json" />
+    <file dst_path="sce_sys/icon0.png" src_path="sce_sys/icon0.png" />
+    <file dst_path="baseq2/pak0.pak" src_path="baseq2/pak0.pak" />
+    <file dst_path="baseq2/pak1.pak" src_path="baseq2/pak1.pak" />
+    <file dst_path="baseq2/pak2.pak" src_path="baseq2/pak2.pak" />
+    <file dst_path="baseq2/video/end.cin" src_path="baseq2/video/end.cin" />
+    <file dst_path="baseq2/video/eou1_.cin" src_path="baseq2/video/eou1_.cin" />
+    <file dst_path="baseq2/video/eou2_.cin" src_path="baseq2/video/eou2_.cin" />
+    <file dst_path="baseq2/video/eou3_.cin" src_path="baseq2/video/eou3_.cin" />
+    <file dst_path="baseq2/video/eou4_.cin" src_path="baseq2/video/eou4_.cin" />
+    <file dst_path="baseq2/video/eou5_.cin" src_path="baseq2/video/eou5_.cin" />
+    <file dst_path="baseq2/video/eou6_.cin" src_path="baseq2/video/eou6_.cin" />
+    <file dst_path="baseq2/video/eou7_.cin" src_path="baseq2/video/eou7_.cin" />
+    <file dst_path="baseq2/video/eou8_.cin" src_path="baseq2/video/eou8_.cin" />
+    <file dst_path="baseq2/video/idlog.cin" src_path="baseq2/video/idlog.cin" />
+    <file dst_path="baseq2/video/ntro.cin" src_path="baseq2/video/ntro.cin" />
+  </files>
+</psproject>
