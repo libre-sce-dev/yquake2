@@ -8,8 +8,8 @@ Prebuilt pkgs are on the [releases](../../releases)
 page, and every CI build has one as an artifact.
 
 ## Building
-With 7z, and the LibreSCE SDK and its libraries, which are in the
-[releases of pacbrew](https://github.com/libre-sce-dev/pacbrew/releases):
+With 7z, and the LibreSCE SDK and its libraries, which are in
+[packages-sdk](https://github.com/LibreSCE/packages-sdk#installing):
 ```sh
 export LIBRE_SCE_SDK=/opt/libre-sce-sdk
 ./build.sh ps4

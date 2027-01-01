@@ -47,7 +47,7 @@ done
 source "${LIBRE_SCE_SDK}/toolchain/${TOOLCHAIN}" || exit 1
 
 if ! "${PKG_CONFIG}" --exists sdl3 egl; then
-    echo "error: SDL3 and Mesa are not installed in the SDK (pacbrew's packages)"
+    echo "error: SDL3 and Mesa are not installed in the SDK (packages-sdk's packages)"
     exit 1
 fi
 
